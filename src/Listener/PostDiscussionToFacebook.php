@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\FacebookPost\Listener;
+namespace ErnestDefoe\FacebookPost\Listener;
 
-use Ernestdefoe\FacebookPost\Job\PublishToFacebookJob;
+use ErnestDefoe\FacebookPost\Job\PublishToFacebookJob;
 use Flarum\Discussion\Discussion;
 use Flarum\Http\UrlGenerator;
 use Flarum\Post\CommentPost;

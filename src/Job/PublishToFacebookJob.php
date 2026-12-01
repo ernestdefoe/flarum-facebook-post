@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\FacebookPost\Job;
+namespace ErnestDefoe\FacebookPost\Job;
 
 use Flarum\Settings\SettingsRepositoryInterface;
 use GuzzleHttp\Client;

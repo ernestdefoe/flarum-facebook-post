@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\FacebookPost\Tests\integration\api;
+namespace ErnestDefoe\FacebookPost\Tests\integration\api;
 
 use Carbon\Carbon;
 use Flarum\Discussion\Discussion;

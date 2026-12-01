@@ -1,6 +1,6 @@
 <?php
 
-use Ernestdefoe\FacebookPost\Listener\PostDiscussionToFacebook;
+use ErnestDefoe\FacebookPost\Listener\PostDiscussionToFacebook;
 use Flarum\Extend;
 use Flarum\Post\Event\Posted;
 

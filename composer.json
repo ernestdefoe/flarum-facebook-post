@@ -22,12 +22,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\FacebookPost\\": "src/"
-        }
+            "ErnestDefoe\\FacebookPost\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\FacebookPost\\Tests\\": "tests/"
+            "ErnestDefoe\\FacebookPost\\Tests\\": "tests/"
         }
     },
     "extra": {
