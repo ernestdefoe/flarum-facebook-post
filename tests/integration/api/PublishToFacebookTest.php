@@ -160,6 +160,7 @@ class PublishToFacebookTest extends TestCase
 
         $this->assertSame([], $this->sent);
     }
+
     #[Test]
     public function a_forum_hosted_image_is_sent_as_a_photo_with_its_query_string_intact()
     {

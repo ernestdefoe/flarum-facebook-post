@@ -146,9 +146,9 @@ class PostDiscussionToFacebook
 
         $this->bus->dispatch(new PublishToFacebookJob(
             destinationType: $destinationType,
-            message:         $message,
-            link:            $link,
-            imageUrl:        $imageUrl !== '' ? $imageUrl : null,
+            message: $message,
+            link: $link,
+            imageUrl: $imageUrl !== '' ? $imageUrl : null,
         ));
     }
 
